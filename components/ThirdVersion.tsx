@@ -10,6 +10,7 @@ import { usePathname, useRouter } from "next/navigation";
 import type { CSSProperties, MouseEvent as ReactMouseEvent, PointerEvent as ReactPointerEvent } from "react";
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { isSectionSlug, type SectionSlug } from "@/lib/sections";
+import NewsletterSignup from "@/components/NewsletterSignup";
 import "@/app/third-version/third-version.css";
 
 type ShapeName = "jelly" | "chair" | "jug" | "cup" | "table";
@@ -46,7 +47,8 @@ function SectionCopy({ slug }: { slug: SectionSlug }) {
     <p>We provide catering for weddings, photo shoots, offices, parties, and private households. We also host a regular supper club, SUPPER SUPPER SUPPER.</p>
   </>;
   if (slug === "supper") return <>
-    <p>SUPPER SUPPER SUPPER is our recurring supper club. It’s our favorite way to bring together a group of people for what we think is a perfect evening. Held in an outdoor/indoor courtyard of a converted clock factory in Camberwell, it begins with a welcome cocktail and mingling before switching to a family style three course meal. We’re lucky to have guests that come back each time – if you’d like to be notified by email of the next event, sign up below.</p>
+    <p>SUPPER SUPPER SUPPER is our recurring supper club. It’s our favorite way to bring together a group of people for what we think is a perfect evening. Held in an outdoor/indoor courtyard of a converted clock factory in Camberwell, it begins with a welcome cocktail and mingling before switching to a family style three course meal. We’re lucky to have guests that come back each time – sign up below if you’d like to be notified of the next event.</p>
+    <NewsletterSignup />
   </>;
   if (slug === "contact") return <p>
     You can email us at<br />

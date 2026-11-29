@@ -444,6 +444,7 @@ body:has(.third-version[data-panel-open="true"]) {
     width: min(912px, calc(100% - 24px));
     max-height: none;
     overflow: visible;
+    pointer-events: auto;
     font-size: clamp(28px, 2.083vw, 40px);
     line-height: 1.2;
   }
