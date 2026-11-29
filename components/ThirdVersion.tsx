@@ -45,6 +45,7 @@ function SectionCopy({ slug }: { slug: SectionSlug }) {
   if (slug === "how-we-work") return <>
     <p>We are a boutique catering company specialising in seasonal, simple food done well. We believe the best food comes from exceptional ingredients and like to work with those who think so too. We work with our friends at Natoora, Flock and Herd Butcher, Neal’s Yard, Tutto Wines, and Fine Cider Company for our events</p>
     <p>We provide catering for weddings, photo shoots, offices, parties, and private households. We also host a regular supper club, SUPPER SUPPER SUPPER.</p>
+    <p>View our <a href="/menus/mora-sample-menu.pdf" target="_blank" rel="noopener noreferrer" aria-label="sample menus (opens in a new tab)">sample menus</a></p>
   </>;
   if (slug === "supper") return <>
     <p>SUPPER SUPPER SUPPER is our recurring supper club. It’s our favorite way to bring together a group of people for what we think is a perfect evening. Held in an outdoor/indoor courtyard of a converted clock factory in Camberwell, it begins with a welcome cocktail and mingling before switching to a family style three course meal. We’re lucky to have guests that come back each time – sign up below if you’d like to be notified of the next event.</p>
@@ -605,15 +606,21 @@ export function ThirdVersion() {
   return (
     <main className="third-version" ref={stageRef} style={stageStyle} data-active={activeShape !== null} data-images-ready={hoverImagesReady ? "true" : "false"} data-hover-colors={colors.hoverColors ? "on" : "off"} data-panel-open={panelIsOpen}>
       <header className="third-header">
-        <Link href="/" onMouseEnter={() => setActiveShape(null)} onFocus={() => setActiveShape(null)}>MORA</Link>
+        <Link href="/" aria-label="MORA" onMouseEnter={() => setActiveShape(null)} onFocus={() => setActiveShape(null)}>
+          <span className="third-header__mark" aria-hidden="true" />
+        </Link>
       </header>
       <div className="third-composition">
         <Link
           className="third-mobile-logo"
           href="/"
           data-previewing={selected ? "true" : "false"}
+          aria-label={mobileLogoText}
           onFocus={() => setActiveShape(null)}
-        >{mobileLogoText}</Link>
+        >
+          <span className="third-mobile-logo__mark" aria-hidden="true" />
+          <span className="third-mobile-logo__label" aria-hidden="true">{mobileLogoText}</span>
+        </Link>
         {shapes.map((shape) => {
           const shapeColor = activeShape && activeShape !== shape.name && !colors.hoverColors
             ? colors.unfocused

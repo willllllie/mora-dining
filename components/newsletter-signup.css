@@ -137,6 +137,12 @@
 
 @keyframes newsletter-spinner { to { transform: rotate(360deg); } }
 
+@media (min-width: 541px) {
+  .newsletter-signup__row { border-bottom: 1px solid currentColor; }
+  .newsletter-signup__row:focus-within { border-bottom-width: 2px; }
+  .newsletter-signup #EMAIL { border-bottom: 0; }
+}
+
 @media (max-width: 540px) {
   .newsletter-signup__row { flex-direction: column; gap: 16px; }
   .newsletter-signup__field { width: 100%; flex: auto; }
