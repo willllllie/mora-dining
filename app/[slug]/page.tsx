@@ -30,9 +30,18 @@ export async function generateMetadata({ params }: SectionPageProps): Promise<Me
 
   if (!section) return {};
 
+  if (slug === "how-we-work") {
+    return {
+      title: "South London Catering & Events",
+      description: "Explore MORA's seasonal catering for weddings, private dining, photo shoots, offices and special events in South London. View our sample menus.",
+      alternates: { canonical: "/how-we-work/" },
+    };
+  }
+
   return {
     title: section.title,
     description: `${section.title} at Mora Dining.`,
+    alternates: { canonical: `/${slug}/` },
   };
 }
 

@@ -43,7 +43,7 @@ function SectionCopy({ slug }: { slug: SectionSlug }) {
     <p>In Cornish Mora means <em>to go out to sea</em>; for us it evokes a sense of place, seasonality and adventure, as well as the ambition to create something of our own.</p>
   </>;
   if (slug === "how-we-work") return <>
-    <p>We are a boutique catering company specialising in seasonal, simple food done well. We believe the best food comes from exceptional ingredients and like to work with those who think so too. We work with our friends at Natoora, Flock and Herd Butcher, Neal’s Yard, Tutto Wines, and Fine Cider Company for our events</p>
+    <p>We are a boutique catering company specialising in seasonal, simple food done well. We believe the best food comes from exceptional ingredients and like to work with those who think so too. We work with our friends at <a href="https://natoora.com/en-GB/" target="_blank" rel="noopener noreferrer">Natoora</a>, <a href="https://flockandherd.com/" target="_blank" rel="noopener noreferrer">Flock and Herd Butcher</a>, <a href="https://www.nealsyarddairy.co.uk/" target="_blank" rel="noopener noreferrer">Neal’s Yard</a>, <a href="https://tuttowines.com/" target="_blank" rel="noopener noreferrer">Tutto Wines</a>, and <a href="https://thefinecider.company/" target="_blank" rel="noopener noreferrer">Fine Cider Company</a> for our events</p>
     <p>We provide catering for weddings, photo shoots, offices, parties, and private households. We also host a regular supper club, SUPPER SUPPER SUPPER.</p>
     <p>View our <a href="/menus/mora-sample-menu.pdf" target="_blank" rel="noopener noreferrer" aria-label="sample menus (opens in a new tab)">sample menus</a></p>
   </>;

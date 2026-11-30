@@ -20,16 +20,20 @@ const areal = localFont({
   display: "swap",
 });
 
+const searchDescription = "MORA is a South London catering company creating seasonal food for weddings, private dining and special events, and hosting a regular supper club.";
+const socialDescription = "MORA is a boutique catering company specialising in seasonal, simple food done well.";
+
 export const metadata: Metadata = {
   metadataBase: new URL("https://mora-dining.netlify.app"),
   title: {
-    default: "Mora Dining",
+    default: "MORA Dining | South London Catering & Supper Club",
     template: "%s — Mora Dining",
   },
-  description: "Playful food, generous tables, and memorable gatherings by Mora Dining.",
+  description: searchDescription,
+  alternates: { canonical: "/" },
   openGraph: {
     title: "Mora Dining",
-    description: "Playful food, generous tables, and memorable gatherings by Mora Dining.",
+    description: socialDescription,
     siteName: "Mora Dining",
     type: "website",
     images: [
@@ -44,7 +48,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Mora Dining",
-    description: "Playful food, generous tables, and memorable gatherings by Mora Dining.",
+    description: socialDescription,
     images: ["/mora-link-preview-v2.png"],
   },
 };
